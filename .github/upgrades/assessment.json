@@ -1,0 +1,3450 @@
+{
+  "settings": {
+    "components": {
+      "code": false,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-02-23T16:51:22.889645Z",
+  "analysisEndTime": "2026-02-23T16:51:48.3779144Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 16,
+      "incidents": 147,
+      "effort": 147
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 90,
+        "Optional": 4,
+        "Potential": 53,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 40,
+        "Project": 2,
+        "Feature": 13,
+        "Api": 92
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "ContosoUniversity.csproj",
+      "startingProject": true,
+      "issues": 13,
+      "storyPoints": 147,
+      "properties": {
+        "appName": "ContosoUniversity",
+        "projectKind": "Wap",
+        "frameworks": [
+          "net48"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": false,
+        "numberOfFiles": 83,
+        "numberOfCodeFiles": 56,
+        "linesTotal": 16497,
+        "linesOfCode": 3392,
+        "totalApiScanned": 1365,
+        "minLinesOfCodeToChange": 92,
+        "maxLinesOfCodeToChange": 92
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "6f249f5f-d9b4-4482-a931-44f17c3cdd81",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+              "protected": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "protectedSnippet": "Antlr, 3.4.1.9004\n\nRecommendation:\n\nRemove Antlr, and replace with new package Antlr4 4.6.6",
+            "label": "Antlr 3.4.1.9004",
+            "properties": {
+              "PackageId": "Antlr",
+              "PackageVersion": "3.4.1.9004",
+              "PackageNewVersion": null,
+              "PackageReplacements": "Replace with new package Antlr4=4.6.6"
+            }
+          }
+        },
+        {
+          "incidentId": "ab8be71f-e552-4b25-a8d0-c03cc927afcc",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Mvc, 5.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.Mvc, 5.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.AspNet.Mvc, 5.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.Mvc, 5.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.Mvc 5.2.9",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Mvc",
+              "PackageVersion": "5.2.9",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "52064517-6f21-463e-a3ef-a5e951a8ca93",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Razor, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.Razor, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.AspNet.Razor, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.Razor, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.Razor 3.2.9",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Razor",
+              "PackageVersion": "3.2.9",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "a7c1d779-fe1c-4c34-8f0b-9ed08c5f11b6",
+          "ruleId": "NuGet.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found",
+              "protected": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found",
+            "protectedSnippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nNo supported version found",
+            "label": "Microsoft.AspNet.Web.Optimization 1.1.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Web.Optimization",
+              "PackageVersion": "1.1.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "69a24625-4570-43f6-9c7c-9fd728aea920",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.WebPages, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNet.WebPages, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.AspNet.WebPages, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNet.WebPages, 3.2.9\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNet.WebPages 3.2.9",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.WebPages",
+              "PackageVersion": "3.2.9",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "1e8ed7c3-ee36-4e63-b312-b9be7067e0c9",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Bcl.AsyncInterfaces, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.3",
+              "protected": "Microsoft.Bcl.AsyncInterfaces, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Bcl.AsyncInterfaces, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.3",
+            "protectedSnippet": "Microsoft.Bcl.AsyncInterfaces, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.AsyncInterfaces, and replace with new package Microsoft.Bcl.AsyncInterfaces 10.0.3",
+            "label": "Microsoft.Bcl.AsyncInterfaces 1.1.1",
+            "properties": {
+              "PackageId": "Microsoft.Bcl.AsyncInterfaces",
+              "PackageVersion": "1.1.1",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "82358fa2-b08d-441c-80c9-410b3301944f",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Bcl.HashCode, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.HashCode, and replace with new package Microsoft.Bcl.HashCode 6.0.0",
+              "protected": "Microsoft.Bcl.HashCode, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.HashCode, and replace with new package Microsoft.Bcl.HashCode 6.0.0"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Bcl.HashCode, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.HashCode, and replace with new package Microsoft.Bcl.HashCode 6.0.0",
+            "protectedSnippet": "Microsoft.Bcl.HashCode, 1.1.1\n\nRecommendation:\n\nRemove Microsoft.Bcl.HashCode, and replace with new package Microsoft.Bcl.HashCode 6.0.0",
+            "label": "Microsoft.Bcl.HashCode 1.1.1",
+            "properties": {
+              "PackageId": "Microsoft.Bcl.HashCode",
+              "PackageVersion": "1.1.1",
+              "PackageNewVersion": "6.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "fe5e373b-005a-4389-9acd-7f5abc6d20cf",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform 2.0.1",
+            "properties": {
+              "PackageId": "Microsoft.CodeDom.Providers.DotNetCompilerPlatform",
+              "PackageVersion": "2.0.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "cfad438c-653c-44aa-a87b-b2fb13d7a823",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.3",
+              "protected": "Microsoft.EntityFrameworkCore, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.3",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.3",
+            "label": "Microsoft.EntityFrameworkCore 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "46284b00-b5d0-4ba6-a59d-838abe708ce3",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Abstractions, and replace with new package Microsoft.EntityFrameworkCore.Abstractions 10.0.3",
+              "protected": "Microsoft.EntityFrameworkCore.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Abstractions, and replace with new package Microsoft.EntityFrameworkCore.Abstractions 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Abstractions, and replace with new package Microsoft.EntityFrameworkCore.Abstractions 10.0.3",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Abstractions, and replace with new package Microsoft.EntityFrameworkCore.Abstractions 10.0.3",
+            "label": "Microsoft.EntityFrameworkCore.Abstractions 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Abstractions",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "40b74ab0-7372-4426-a6a4-327aea04e636",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Analyzers, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Analyzers, and replace with new package Microsoft.EntityFrameworkCore.Analyzers 10.0.3",
+              "protected": "Microsoft.EntityFrameworkCore.Analyzers, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Analyzers, and replace with new package Microsoft.EntityFrameworkCore.Analyzers 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Analyzers, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Analyzers, and replace with new package Microsoft.EntityFrameworkCore.Analyzers 10.0.3",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Analyzers, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Analyzers, and replace with new package Microsoft.EntityFrameworkCore.Analyzers 10.0.3",
+            "label": "Microsoft.EntityFrameworkCore.Analyzers 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Analyzers",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "a7c4fe72-7592-47dd-ae80-26e3187e8b69",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Relational, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 10.0.3",
+              "protected": "Microsoft.EntityFrameworkCore.Relational, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Relational, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 10.0.3",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Relational, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Relational, and replace with new package Microsoft.EntityFrameworkCore.Relational 10.0.3",
+            "label": "Microsoft.EntityFrameworkCore.Relational 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Relational",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "44a534d2-1820-46b9-bcf6-9245c8b23826",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.SqlServer, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.3",
+              "protected": "Microsoft.EntityFrameworkCore.SqlServer, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.SqlServer, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.3",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.SqlServer, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.3",
+            "label": "Microsoft.EntityFrameworkCore.SqlServer 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.SqlServer",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "8d19ef58-93d4-4b64-85c0-bcbe64cfb089",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.Tools, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.3",
+              "protected": "Microsoft.EntityFrameworkCore.Tools, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.Tools, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.3",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.Tools, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.EntityFrameworkCore.Tools, and replace with new package Microsoft.EntityFrameworkCore.Tools 10.0.3",
+            "label": "Microsoft.EntityFrameworkCore.Tools 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.Tools",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "10bab40a-9289-4307-a88f-28a5c3d31be2",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Caching.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Abstractions, and replace with new package Microsoft.Extensions.Caching.Abstractions 10.0.3",
+              "protected": "Microsoft.Extensions.Caching.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Abstractions, and replace with new package Microsoft.Extensions.Caching.Abstractions 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Caching.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Abstractions, and replace with new package Microsoft.Extensions.Caching.Abstractions 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Caching.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Abstractions, and replace with new package Microsoft.Extensions.Caching.Abstractions 10.0.3",
+            "label": "Microsoft.Extensions.Caching.Abstractions 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Caching.Abstractions",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "eeb4da58-4cd1-4736-b97b-f57f1ffef46d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Caching.Memory, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Memory, and replace with new package Microsoft.Extensions.Caching.Memory 10.0.3",
+              "protected": "Microsoft.Extensions.Caching.Memory, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Memory, and replace with new package Microsoft.Extensions.Caching.Memory 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Caching.Memory, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Memory, and replace with new package Microsoft.Extensions.Caching.Memory 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Caching.Memory, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Caching.Memory, and replace with new package Microsoft.Extensions.Caching.Memory 10.0.3",
+            "label": "Microsoft.Extensions.Caching.Memory 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Caching.Memory",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "2ebef9da-7390-4171-a69c-34be08396c0e",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.3",
+              "protected": "Microsoft.Extensions.Configuration, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Configuration, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Configuration, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration, and replace with new package Microsoft.Extensions.Configuration 10.0.3",
+            "label": "Microsoft.Extensions.Configuration 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "fa5efaa9-6ea1-4a0b-bb54-8ca9284d98b9",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Abstractions, and replace with new package Microsoft.Extensions.Configuration.Abstractions 10.0.3",
+              "protected": "Microsoft.Extensions.Configuration.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Abstractions, and replace with new package Microsoft.Extensions.Configuration.Abstractions 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Abstractions, and replace with new package Microsoft.Extensions.Configuration.Abstractions 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Abstractions, and replace with new package Microsoft.Extensions.Configuration.Abstractions 10.0.3",
+            "label": "Microsoft.Extensions.Configuration.Abstractions 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Abstractions",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c3a760ca-a4c4-4372-a451-cd4dd9eab474",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Binder, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Binder, and replace with new package Microsoft.Extensions.Configuration.Binder 10.0.3",
+              "protected": "Microsoft.Extensions.Configuration.Binder, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Binder, and replace with new package Microsoft.Extensions.Configuration.Binder 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Binder, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Binder, and replace with new package Microsoft.Extensions.Configuration.Binder 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Binder, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Binder, and replace with new package Microsoft.Extensions.Configuration.Binder 10.0.3",
+            "label": "Microsoft.Extensions.Configuration.Binder 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Binder",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "71ebdbb8-8f49-464c-b1bb-aff8fbff967f",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.3",
+              "protected": "Microsoft.Extensions.DependencyInjection, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection, and replace with new package Microsoft.Extensions.DependencyInjection 10.0.3",
+            "label": "Microsoft.Extensions.DependencyInjection 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f5955c72-8634-47c0-bf45-a159378cce34",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.DependencyInjection.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.3",
+              "protected": "Microsoft.Extensions.DependencyInjection.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.DependencyInjection.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.DependencyInjection.Abstractions, and replace with new package Microsoft.Extensions.DependencyInjection.Abstractions 10.0.3",
+            "label": "Microsoft.Extensions.DependencyInjection.Abstractions 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "ea512720-cb2a-4ef3-b97e-a9fce6ca6309",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Logging, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.3",
+              "protected": "Microsoft.Extensions.Logging, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Logging, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Logging, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging, and replace with new package Microsoft.Extensions.Logging 10.0.3",
+            "label": "Microsoft.Extensions.Logging 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Logging",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "bd8c8da5-9980-4594-b781-513a8630130f",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Logging.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 10.0.3",
+              "protected": "Microsoft.Extensions.Logging.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Logging.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Logging.Abstractions, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Logging.Abstractions, and replace with new package Microsoft.Extensions.Logging.Abstractions 10.0.3",
+            "label": "Microsoft.Extensions.Logging.Abstractions 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Logging.Abstractions",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "88ba9a63-06ec-45d8-b496-1a7e4e1eca26",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Options, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 10.0.3",
+              "protected": "Microsoft.Extensions.Options, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Options, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Options, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Options, and replace with new package Microsoft.Extensions.Options 10.0.3",
+            "label": "Microsoft.Extensions.Options 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Options",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "6f6031da-94f0-409f-881f-1f9d0b1fceba",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Primitives, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Primitives, and replace with new package Microsoft.Extensions.Primitives 10.0.3",
+              "protected": "Microsoft.Extensions.Primitives, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Primitives, and replace with new package Microsoft.Extensions.Primitives 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Extensions.Primitives, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Primitives, and replace with new package Microsoft.Extensions.Primitives 10.0.3",
+            "protectedSnippet": "Microsoft.Extensions.Primitives, 3.1.32\n\nRecommendation:\n\nRemove Microsoft.Extensions.Primitives, and replace with new package Microsoft.Extensions.Primitives 10.0.3",
+            "label": "Microsoft.Extensions.Primitives 3.1.32",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Primitives",
+              "PackageVersion": "3.1.32",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b75f5e08-1a9e-4061-9deb-1452815fe2e2",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Web.Infrastructure, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.Web.Infrastructure, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Web.Infrastructure, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.Web.Infrastructure, 2.0.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.Web.Infrastructure 2.0.1",
+            "properties": {
+              "PackageId": "Microsoft.Web.Infrastructure",
+              "PackageVersion": "2.0.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "994a20cd-185b-4ee1-9f17-9fe7918eb4fe",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "NETStandard.Library, 2.0.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "NETStandard.Library, 2.0.3\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "NETStandard.Library, 2.0.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "NETStandard.Library, 2.0.3\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "NETStandard.Library 2.0.3",
+            "properties": {
+              "PackageId": "NETStandard.Library",
+              "PackageVersion": "2.0.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c765c545-2f6c-44fa-a532-396cb2d56f1d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+              "protected": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "label": "Newtonsoft.Json 13.0.3",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "13.0.3",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b0ba0085-46a9-415d-984b-bbff33a17019",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Buffers, 4.5.1\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Buffers 4.5.1",
+            "properties": {
+              "PackageId": "System.Buffers",
+              "PackageVersion": "4.5.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "6bec081f-803e-48e8-8ef7-38fe37ef016e",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Collections.Immutable, 1.7.1\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.3",
+              "protected": "System.Collections.Immutable, 1.7.1\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Collections.Immutable, 1.7.1\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.3",
+            "protectedSnippet": "System.Collections.Immutable, 1.7.1\n\nRecommendation:\n\nRemove System.Collections.Immutable, and replace with new package System.Collections.Immutable 10.0.3",
+            "label": "System.Collections.Immutable 1.7.1",
+            "properties": {
+              "PackageId": "System.Collections.Immutable",
+              "PackageVersion": "1.7.1",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "01120302-eb8f-419f-9cfe-cc5e670747fc",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.ComponentModel.Annotations, 4.7.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.ComponentModel.Annotations, 4.7.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.ComponentModel.Annotations, 4.7.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.ComponentModel.Annotations, 4.7.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.ComponentModel.Annotations 4.7.0",
+            "properties": {
+              "PackageId": "System.ComponentModel.Annotations",
+              "PackageVersion": "4.7.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "e5686a59-fba1-4b60-b005-9c884beac76d",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Diagnostics.DiagnosticSource, 4.7.1\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.3",
+              "protected": "System.Diagnostics.DiagnosticSource, 4.7.1\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.3"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Diagnostics.DiagnosticSource, 4.7.1\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.3",
+            "protectedSnippet": "System.Diagnostics.DiagnosticSource, 4.7.1\n\nRecommendation:\n\nRemove System.Diagnostics.DiagnosticSource, and replace with new package System.Diagnostics.DiagnosticSource 10.0.3",
+            "label": "System.Diagnostics.DiagnosticSource 4.7.1",
+            "properties": {
+              "PackageId": "System.Diagnostics.DiagnosticSource",
+              "PackageVersion": "4.7.1",
+              "PackageNewVersion": "10.0.3",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "c7735699-8ac7-42ea-a70c-0a0e7d1f3a58",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Memory, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Memory 4.5.4",
+            "properties": {
+              "PackageId": "System.Memory",
+              "PackageVersion": "4.5.4",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "78b791e8-2e0e-44e6-8c10-418b6f5d4ce0",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Numerics.Vectors, 4.5.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Numerics.Vectors 4.5.0",
+            "properties": {
+              "PackageId": "System.Numerics.Vectors",
+              "PackageVersion": "4.5.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3f0b1448-337b-4ac3-98bf-f1d08412c197",
+          "ruleId": "NuGet.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Runtime.CompilerServices.Unsafe, 4.5.3\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2",
+              "protected": "System.Runtime.CompilerServices.Unsafe, 4.5.3\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Runtime.CompilerServices.Unsafe, 4.5.3\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2",
+            "protectedSnippet": "System.Runtime.CompilerServices.Unsafe, 4.5.3\n\nRecommendation:\n\nRemove System.Runtime.CompilerServices.Unsafe, and replace with new package System.Runtime.CompilerServices.Unsafe 6.1.2",
+            "label": "System.Runtime.CompilerServices.Unsafe 4.5.3",
+            "properties": {
+              "PackageId": "System.Runtime.CompilerServices.Unsafe",
+              "PackageVersion": "4.5.3",
+              "PackageNewVersion": "6.1.2",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "61ffec10-56f3-4798-90af-23709adc5b19",
+          "ruleId": "NuGet.0003",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Threading.Tasks.Extensions, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "System.Threading.Tasks.Extensions, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "System.Threading.Tasks.Extensions, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "System.Threading.Tasks.Extensions, 4.5.4\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "System.Threading.Tasks.Extensions 4.5.4",
+            "properties": {
+              "PackageId": "System.Threading.Tasks.Extensions",
+              "PackageVersion": "4.5.4",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "b9f28134-d403-4c73-8b05-eabd813b4fea",
+          "ruleId": "NuGet.0005",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+              "protected": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+            "protectedSnippet": "Microsoft.AspNet.Web.Optimization, 1.1.3\n\nRecommendation:\n\nShould be replaced.\nRemove Microsoft.AspNet.Web.Optimization, and replace with new package LigerShark.WebOptimizer.Core, 3.0.477",
+            "label": "Microsoft.AspNet.Web.Optimization 1.1.3",
+            "properties": {
+              "PackageId": "Microsoft.AspNet.Web.Optimization",
+              "PackageVersion": "1.1.3",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "804b8f4f-4e45-4128-b90f-095350c6dd3a",
+          "ruleId": "NuGet.0004",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nMicrosoft.Data.SqlClient, 6.1.4",
+              "protected": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nMicrosoft.Data.SqlClient, 6.1.4"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nMicrosoft.Data.SqlClient, 6.1.4",
+            "protectedSnippet": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nMicrosoft.Data.SqlClient, 6.1.4",
+            "label": "Microsoft.Data.SqlClient 2.1.4",
+            "properties": {
+              "PackageId": "Microsoft.Data.SqlClient",
+              "PackageVersion": "2.1.4",
+              "PackageNewVersion": "6.1.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "ab175d80-bbc7-46e6-ba76-6a135048b335",
+          "ruleId": "NuGet.0005",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nAn important security issue exists in this version of the package. It is recommended to update to a newer version.\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-0056\nRemove Microsoft.Data.SqlClient, and replace with new package Microsoft.Data.SqlClient, 6.1.4",
+              "protected": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nAn important security issue exists in this version of the package. It is recommended to update to a newer version.\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-0056\nRemove Microsoft.Data.SqlClient, and replace with new package Microsoft.Data.SqlClient, 6.1.4"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nAn important security issue exists in this version of the package. It is recommended to update to a newer version.\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-0056\nRemove Microsoft.Data.SqlClient, and replace with new package Microsoft.Data.SqlClient, 6.1.4",
+            "protectedSnippet": "Microsoft.Data.SqlClient, 2.1.4\n\nRecommendation:\n\nAn important security issue exists in this version of the package. It is recommended to update to a newer version.\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-0056\nRemove Microsoft.Data.SqlClient, and replace with new package Microsoft.Data.SqlClient, 6.1.4",
+            "label": "Microsoft.Data.SqlClient 2.1.4",
+            "properties": {
+              "PackageId": "Microsoft.Data.SqlClient",
+              "PackageVersion": "2.1.4",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "5d9f00cb-523b-4278-891a-6a6010feb7b8",
+          "ruleId": "NuGet.0005",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Identity.Client, 4.21.1\n\nRecommendation:\n\nMove to latest Microsoft.Identity.Client. See https://aka.ms/msal/LTS for details.\nRemove Microsoft.Identity.Client, and replace with new package Microsoft.Identity.Client, 4.82.1",
+              "protected": "Microsoft.Identity.Client, 4.21.1\n\nRecommendation:\n\nMove to latest Microsoft.Identity.Client. See https://aka.ms/msal/LTS for details.\nRemove Microsoft.Identity.Client, and replace with new package Microsoft.Identity.Client, 4.82.1"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Microsoft.Identity.Client, 4.21.1\n\nRecommendation:\n\nMove to latest Microsoft.Identity.Client. See https://aka.ms/msal/LTS for details.\nRemove Microsoft.Identity.Client, and replace with new package Microsoft.Identity.Client, 4.82.1",
+            "protectedSnippet": "Microsoft.Identity.Client, 4.21.1\n\nRecommendation:\n\nMove to latest Microsoft.Identity.Client. See https://aka.ms/msal/LTS for details.\nRemove Microsoft.Identity.Client, and replace with new package Microsoft.Identity.Client, 4.82.1",
+            "label": "Microsoft.Identity.Client 4.21.1",
+            "properties": {
+              "PackageId": "Microsoft.Identity.Client",
+              "PackageVersion": "4.21.1",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "1df4d424-eef5-4ba0-a2f3-cb385bdc7dd2",
+          "ruleId": "Project.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "ContosoUniversity.csproj"
+          }
+        },
+        {
+          "incidentId": "7a8bd843-68d4-43c5-9315-afa256cf231e",
+          "ruleId": "Project.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0",
+              "protected": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0"
+            },
+            "kind": "File",
+            "path": "ContosoUniversity.csproj",
+            "snippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0",
+            "protectedSnippet": "Current target framework: .NETFramework,Version=v4.8\nRecommended target framework: net10.0",
+            "properties": {
+              "CurrentTargetFramework": ".NETFramework,Version=v4.8",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "13ae800c-b93b-4ae4-91e6-8064a8a21c58",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Courses\\Create.cshtml"
+          }
+        },
+        {
+          "incidentId": "a6df5f88-a4f0-4260-8bc5-efddb69e12f6",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Courses\\Edit.cshtml"
+          }
+        },
+        {
+          "incidentId": "c360f5dc-5211-4240-8308-b67bf749b08a",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Departments\\Create.cshtml"
+          }
+        },
+        {
+          "incidentId": "a8b9feb0-59df-48bc-8291-6f5f7761d831",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Departments\\Edit.cshtml"
+          }
+        },
+        {
+          "incidentId": "24f83462-a95a-4a79-a798-59a42a4237b3",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Instructors\\Create.cshtml"
+          }
+        },
+        {
+          "incidentId": "7c711676-a47c-4124-a798-53b98fc01fcb",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Instructors\\Edit.cshtml"
+          }
+        },
+        {
+          "incidentId": "c34b0ae7-8cb7-4d4e-889c-10a2085ede9d",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Shared\\_Layout.cshtml"
+          }
+        },
+        {
+          "incidentId": "d8c72129-b285-4ff7-82b5-412626c7c9d5",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Students\\Create.cshtml"
+          }
+        },
+        {
+          "incidentId": "7cad7530-bb5e-4717-887d-c7e4b22d3a12",
+          "ruleId": "Feature.0001",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Views\\Students\\Edit.cshtml"
+          }
+        },
+        {
+          "incidentId": "88fbbc2c-2259-42b7-a037-e9a0f97ca297",
+          "ruleId": "Feature.1000",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "cd686171-3614-4d2d-9564-c03f66842cf6",
+          "ruleId": "Feature.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Global.asax.cs"
+          }
+        },
+        {
+          "incidentId": "4ca8749e-ecda-4b6a-8069-81c4f6e8af9a",
+          "ruleId": "Feature.0002",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "App_Start\\RouteConfig.cs"
+          }
+        },
+        {
+          "incidentId": "7b7e77ca-cb09-4f35-b0f2-ea2db809222c",
+          "ruleId": "Feature.0008",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "kind": "File",
+            "path": "Services\\NotificationService.cs"
+          }
+        },
+        {
+          "incidentId": "f75db742-7586-4a03-935d-d4d6f2085e52",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue?.Dispose();",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue?.Dispose();",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 116,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d5940026-9c49-47aa-b97b-e68b95ff2fd9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+              "protected": "T:System.Messaging.MessageQueueErrorCode"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+            "protectedSnippet": "T:System.Messaging.MessageQueueErrorCode",
+            "label": "T:System.Messaging.MessageQueueErrorCode",
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "a9154668-3814-4ca6-9eb9-f49a63a5a840",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+              "protected": "T:System.Messaging.MessageQueueErrorCode"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+            "protectedSnippet": "T:System.Messaging.MessageQueueErrorCode",
+            "label": "T:System.Messaging.MessageQueueErrorCode",
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "6880aadb-f8e5-44c6-93cb-1b49a6723bbf",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+              "protected": "F:System.Messaging.MessageQueueErrorCode.IOTimeout"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+            "protectedSnippet": "F:System.Messaging.MessageQueueErrorCode.IOTimeout",
+            "label": "F:System.Messaging.MessageQueueErrorCode.IOTimeout",
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "83a6bf4c-f649-40dd-9f6b-d7de739e6fe2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+              "protected": "T:System.Messaging.MessageQueueErrorCode"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+            "protectedSnippet": "T:System.Messaging.MessageQueueErrorCode",
+            "label": "T:System.Messaging.MessageQueueErrorCode",
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0b3b339c-a7c4-4515-bea1-9d961891689a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+              "protected": "P:System.Messaging.MessageQueueException.MessageQueueErrorCode"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "try\r\n            {\r\n                var message = _queue.Receive(TimeSpan.FromSeconds(1));\r\n                var jsonContent = message.Body.ToString();\r\n                return JsonConvert.DeserializeObject\u003CNotification\u003E(jsonContent);\r\n            }\r\n            catch (MessageQueueException ex) when (ex.MessageQueueErrorCode == MessageQueueErrorCode.IOTimeout)\r\n            {\r\n                // No messages available\r\n                return null;\r\n            }\r\n            catch (Exception ex)\r\n            {\r\n                System.Diagnostics.Debug.WriteLine($\u0022Failed to receive notification: {ex.Message}\u0022);\r\n                return null;\r\n            }",
+            "protectedSnippet": "P:System.Messaging.MessageQueueException.MessageQueueErrorCode",
+            "label": "P:System.Messaging.MessageQueueException.MessageQueueErrorCode",
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "19dd0f52-184d-4e40-b5e9-a824b4c3440a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var jsonContent = message.Body.ToString();",
+              "protected": "P:System.Messaging.Message.Body"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var jsonContent = message.Body.ToString();",
+            "protectedSnippet": "P:System.Messaging.Message.Body",
+            "label": "P:System.Messaging.Message.Body",
+            "line": 74,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "e5abe2dd-323f-4359-ab92-16595b01a9e4",
+          "ruleId": "Api.0002",
+          "description": "Breaking change: New TimeSpan.From*() overloads that take integers ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+              "protected": "M:System.TimeSpan.FromSeconds(System.Double)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+            "protectedSnippet": "M:System.TimeSpan.FromSeconds(System.Double)",
+            "label": "M:System.TimeSpan.FromSeconds(System.Double)",
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/core-libraries/9.0/timespan-from-overloads.md",
+                "isCustom": false
+              }
+            ],
+            "line": 73,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6659bc88-c930-4939-b44c-9616c46b7051",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 73,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "727515f4-eb82-49b6-9534-cfee86755a31",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+              "protected": "T:System.Messaging.Message"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+            "protectedSnippet": "T:System.Messaging.Message",
+            "label": "T:System.Messaging.Message",
+            "line": 73,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "c0a8b826-2d69-4882-9c99-7b713e7b4333",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+              "protected": "M:System.Messaging.MessageQueue.Receive(System.TimeSpan)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = _queue.Receive(TimeSpan.FromSeconds(1));",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.Receive(System.TimeSpan)",
+            "label": "M:System.Messaging.MessageQueue.Receive(System.TimeSpan)",
+            "line": 73,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6bc62b70-0a11-45a3-8bef-6177b8b57ff8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Send(message);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Send(message);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 60,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "07ec9ab4-a1f4-4c22-b04c-793e2ce8a0b4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Send(message);",
+              "protected": "M:System.Messaging.MessageQueue.Send(System.Object)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Send(message);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.Send(System.Object)",
+            "label": "M:System.Messaging.MessageQueue.Send(System.Object)",
+            "line": 60,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "670ee6b4-d695-4f43-a140-a4fa5e59ad61",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "T:System.Messaging.MessagePriority"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "T:System.Messaging.MessagePriority",
+            "label": "T:System.Messaging.MessagePriority",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6a027650-c016-4503-8d9a-6d07f2752fed",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "T:System.Messaging.MessagePriority"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "T:System.Messaging.MessagePriority",
+            "label": "T:System.Messaging.MessagePriority",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "d487541e-3377-4456-9297-c9db53f9fcc9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "F:System.Messaging.MessagePriority.Normal"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "F:System.Messaging.MessagePriority.Normal",
+            "label": "F:System.Messaging.MessagePriority.Normal",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "8ae14292-b77c-4d60-a17b-c34c6f504fd2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "T:System.Messaging.MessagePriority"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "T:System.Messaging.MessagePriority",
+            "label": "T:System.Messaging.MessagePriority",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "bbfd853b-3f2c-4bd5-8810-99e983b00868",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "P:System.Messaging.Message.Priority"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "P:System.Messaging.Message.Priority",
+            "label": "P:System.Messaging.Message.Priority",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "5c42e30f-2319-4d28-b8bc-099edf8bf0b0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "P:System.Messaging.Message.Label"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "P:System.Messaging.Message.Label",
+            "label": "P:System.Messaging.Message.Label",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a194c587-f403-4915-b77d-93b10818af13",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "T:System.Messaging.Message"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "T:System.Messaging.Message",
+            "label": "T:System.Messaging.Message",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "b18fbbc7-57f1-4401-a4a3-28479dd59e2d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+              "protected": "M:System.Messaging.Message.#ctor(System.Object)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "var message = new Message(jsonMessage)\r\n                {\r\n                    Label = $\u0022{entityType} {operation}\u0022,\r\n                    Priority = MessagePriority.Normal\r\n                };",
+            "protectedSnippet": "M:System.Messaging.Message.#ctor(System.Object)",
+            "label": "M:System.Messaging.Message.#ctor(System.Object)",
+            "line": 54,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "8866da82-6c79-44de-80f0-cd16ea3138b4",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "T:System.Messaging.XmlMessageFormatter"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "T:System.Messaging.XmlMessageFormatter",
+            "label": "T:System.Messaging.XmlMessageFormatter",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "71111217-4d93-4628-9c93-b94bf490bfac",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "M:System.Messaging.XmlMessageFormatter.#ctor(System.Type[])"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "M:System.Messaging.XmlMessageFormatter.#ctor(System.Type[])",
+            "label": "M:System.Messaging.XmlMessageFormatter.#ctor(System.Type[])",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "76ddbc74-3257-464c-90f8-a985ada9943a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5bedeaf5-be4e-4fbe-b6a0-fffdf61e2be2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "T:System.Messaging.IMessageFormatter"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "T:System.Messaging.IMessageFormatter",
+            "label": "T:System.Messaging.IMessageFormatter",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "21459cd7-c306-4585-8bf9-cd9e1713c8c9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "P:System.Messaging.MessageQueue.Formatter"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "P:System.Messaging.MessageQueue.Formatter",
+            "label": "P:System.Messaging.MessageQueue.Formatter",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "529dfc45-45f7-4e56-bb76-464eed76e2e5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = new MessageQueue(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = new MessageQueue(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 26,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "84dd1077-ed31-435e-9b26-f5251d33025e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = new MessageQueue(_queuePath);",
+              "protected": "M:System.Messaging.MessageQueue.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = new MessageQueue(_queuePath);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.#ctor(System.String)",
+            "label": "M:System.Messaging.MessageQueue.#ctor(System.String)",
+            "line": 26,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "9f436aae-435f-45e7-91e5-ae0aacd05488",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = new MessageQueue(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = new MessageQueue(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 26,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "bf13bde1-8432-4062-8482-fd1b3379ba75",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "T:System.Messaging.MessageQueueAccessRights"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "T:System.Messaging.MessageQueueAccessRights",
+            "label": "T:System.Messaging.MessageQueueAccessRights",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "1c0f5a04-eb1e-467b-86bf-ada125994cad",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "T:System.Messaging.MessageQueueAccessRights"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "T:System.Messaging.MessageQueueAccessRights",
+            "label": "T:System.Messaging.MessageQueueAccessRights",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "c140edab-2af6-42db-9ee3-326a9ceec442",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "F:System.Messaging.MessageQueueAccessRights.FullControl"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "F:System.Messaging.MessageQueueAccessRights.FullControl",
+            "label": "F:System.Messaging.MessageQueueAccessRights.FullControl",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "d8ebe882-4d13-4ffe-b931-4f3c8b8fad7f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "23f56a7e-ad93-422f-9a94-dadb7ff95b13",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "M:System.Messaging.MessageQueue.SetPermissions(System.String,System.Messaging.MessageQueueAccessRights)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.SetPermissions(System.String,System.Messaging.MessageQueueAccessRights)",
+            "label": "M:System.Messaging.MessageQueue.SetPermissions(System.String,System.Messaging.MessageQueueAccessRights)",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "519a4a5d-8a04-4d14-a557-db45e5920c47",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "f2d6e027-c7ec-411f-bfaf-7e3e51eb2d3f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a1552abc-5973-43f7-83b6-9304a5bf67b6",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "M:System.Messaging.MessageQueue.Create(System.String)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.Create(System.String)",
+            "label": "M:System.Messaging.MessageQueue.Create(System.String)",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "fb255b93-a65b-4f64-b065-00ec4fe5b779",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "560e74cf-3f2b-4b34-92c2-609794771cd9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 19,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "6cc1968c-509f-4a97-a43d-e1e655be2354",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+              "protected": "M:System.Messaging.MessageQueue.Exists(System.String)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.Exists(System.String)",
+            "label": "M:System.Messaging.MessageQueue.Exists(System.String)",
+            "line": 19,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "21ccaa6c-d943-4fee-aea9-eb31f6e0e5cc",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+              "protected": "T:System.Configuration.ConfigurationManager"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+            "protectedSnippet": "T:System.Configuration.ConfigurationManager",
+            "label": "T:System.Configuration.ConfigurationManager",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 16,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "7d53ee79-2526-4780-96b5-4e78e9914d4e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+              "protected": "P:System.Configuration.ConfigurationManager.AppSettings"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+            "protectedSnippet": "P:System.Configuration.ConfigurationManager.AppSettings",
+            "label": "P:System.Configuration.ConfigurationManager.AppSettings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 16,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d0da4226-956c-4cdd-b745-876e7b67cf4b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 11,
+            "column": 38
+          }
+        },
+        {
+          "incidentId": "fe2bf9be-a9bc-4983-a709-699a7c99a97e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "T:System.Messaging.XmlMessageFormatter"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "T:System.Messaging.XmlMessageFormatter",
+            "label": "T:System.Messaging.XmlMessageFormatter",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "eeff3b66-1891-47b4-afdc-4c3906205556",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "M:System.Messaging.XmlMessageFormatter.#ctor(System.Type[])"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "M:System.Messaging.XmlMessageFormatter.#ctor(System.Type[])",
+            "label": "M:System.Messaging.XmlMessageFormatter.#ctor(System.Type[])",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "60106128-c4b6-414c-ac51-d4fa909c983b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9fb38f2c-5e4c-4d8a-bfa4-741817dd5d5e",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "T:System.Messaging.IMessageFormatter"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "T:System.Messaging.IMessageFormatter",
+            "label": "T:System.Messaging.IMessageFormatter",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "109d06ce-b35f-45ca-a71b-674a937737f5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+              "protected": "P:System.Messaging.MessageQueue.Formatter"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.Formatter = new XmlMessageFormatter(new Type[] { typeof(string) });",
+            "protectedSnippet": "P:System.Messaging.MessageQueue.Formatter",
+            "label": "P:System.Messaging.MessageQueue.Formatter",
+            "line": 30,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "2e0e893c-5e33-410b-b6fb-786c0e665f36",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = new MessageQueue(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = new MessageQueue(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 26,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "e54beabb-3213-43bc-b5c1-e274a6fb991d",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = new MessageQueue(_queuePath);",
+              "protected": "M:System.Messaging.MessageQueue.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = new MessageQueue(_queuePath);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.#ctor(System.String)",
+            "label": "M:System.Messaging.MessageQueue.#ctor(System.String)",
+            "line": 26,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "183f202e-aaa8-432c-a1db-358b450f9aca",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = new MessageQueue(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = new MessageQueue(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 26,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "b24be80f-8a6b-4f66-9d76-4d7576ca6cc0",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "T:System.Messaging.MessageQueueAccessRights"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "T:System.Messaging.MessageQueueAccessRights",
+            "label": "T:System.Messaging.MessageQueueAccessRights",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "fb6077aa-bbfd-4f0b-918a-692c87a42cbc",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "T:System.Messaging.MessageQueueAccessRights"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "T:System.Messaging.MessageQueueAccessRights",
+            "label": "T:System.Messaging.MessageQueueAccessRights",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "5625d6e3-fab4-4a3a-809d-33aecc619ddd",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "F:System.Messaging.MessageQueueAccessRights.FullControl"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "F:System.Messaging.MessageQueueAccessRights.FullControl",
+            "label": "F:System.Messaging.MessageQueueAccessRights.FullControl",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "5d43cc05-730e-49c8-ae37-3c72f9ae82b3",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "d98408e4-aa01-450b-ba70-c8fb48be52f2",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+              "protected": "M:System.Messaging.MessageQueue.SetPermissions(System.String,System.Messaging.MessageQueueAccessRights)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.SetPermissions(System.String,System.Messaging.MessageQueueAccessRights)",
+            "label": "M:System.Messaging.MessageQueue.SetPermissions(System.String,System.Messaging.MessageQueueAccessRights)",
+            "line": 22,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "47052a2f-35c3-4d6e-a2f0-9b0251c221b5",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "53cb1028-cac4-4ea1-b78e-16652763d6bb",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "66d7bd21-782f-4820-a27c-5e0cd333793b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "M:System.Messaging.MessageQueue.Create(System.String)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.Create(System.String)",
+            "label": "M:System.Messaging.MessageQueue.Create(System.String)",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "83999c4f-65b7-4dd1-a031-896d802b7c7f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queue = MessageQueue.Create(_queuePath);",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queue = MessageQueue.Create(_queuePath);",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 21,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "921aa33e-43e7-44cd-a263-7a9c307af257",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+              "protected": "T:System.Messaging.MessageQueue"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+            "protectedSnippet": "T:System.Messaging.MessageQueue",
+            "label": "T:System.Messaging.MessageQueue",
+            "line": 19,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d4e2827b-ce7c-40c5-82bf-07cff53335a9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+              "protected": "M:System.Messaging.MessageQueue.Exists(System.String)"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "if (!MessageQueue.Exists(_queuePath))\r\n            {\r\n                _queue = MessageQueue.Create(_queuePath);\r\n                _queue.SetPermissions(\u0022Everyone\u0022, MessageQueueAccessRights.FullControl);\r\n            }\r\n            else\r\n            {\r\n                _queue = new MessageQueue(_queuePath);\r\n            }",
+            "protectedSnippet": "M:System.Messaging.MessageQueue.Exists(System.String)",
+            "label": "M:System.Messaging.MessageQueue.Exists(System.String)",
+            "line": 19,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ce10dce8-f02d-463e-a142-2774568191c2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+              "protected": "T:System.Configuration.ConfigurationManager"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+            "protectedSnippet": "T:System.Configuration.ConfigurationManager",
+            "label": "T:System.Configuration.ConfigurationManager",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 16,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "5fa677f8-a5ac-4791-9b51-53da4c003602",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+              "protected": "P:System.Configuration.ConfigurationManager.AppSettings"
+            },
+            "kind": "File",
+            "path": "Services\\NotificationService.cs",
+            "snippet": "_queuePath = ConfigurationManager.AppSettings[\u0022NotificationQueuePath\u0022] ?? @\u0022.\\Private$\\ContosoUniversityNotifications\u0022;",
+            "protectedSnippet": "P:System.Configuration.ConfigurationManager.AppSettings",
+            "label": "P:System.Configuration.ConfigurationManager.AppSettings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 16,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "034593f2-c5b2-4518-a3b9-1df7bdee42a0",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "T:System.Configuration.ConfigurationManager"
+            },
+            "kind": "File",
+            "path": "Data\\SchoolContextFactory.cs",
+            "snippet": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "T:System.Configuration.ConfigurationManager",
+            "label": "T:System.Configuration.ConfigurationManager",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "48a69f49-4280-4db1-a30a-52e384c0ed6e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "T:System.Configuration.ConnectionStringSettingsCollection"
+            },
+            "kind": "File",
+            "path": "Data\\SchoolContextFactory.cs",
+            "snippet": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "T:System.Configuration.ConnectionStringSettingsCollection",
+            "label": "T:System.Configuration.ConnectionStringSettingsCollection",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c620fc6b-1bc1-421a-a1c9-4bc5860d69f3",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "P:System.Configuration.ConfigurationManager.ConnectionStrings"
+            },
+            "kind": "File",
+            "path": "Data\\SchoolContextFactory.cs",
+            "snippet": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "P:System.Configuration.ConfigurationManager.ConnectionStrings",
+            "label": "P:System.Configuration.ConfigurationManager.ConnectionStrings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "b4515dbb-0190-41c4-a9b0-9e0d3a534d6a",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "T:System.Configuration.ConnectionStringSettings"
+            },
+            "kind": "File",
+            "path": "Data\\SchoolContextFactory.cs",
+            "snippet": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "T:System.Configuration.ConnectionStringSettings",
+            "label": "T:System.Configuration.ConnectionStringSettings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "be02b857-0308-4a92-8e67-c2eaa5250280",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "P:System.Configuration.ConnectionStringSettingsCollection.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "Data\\SchoolContextFactory.cs",
+            "snippet": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "P:System.Configuration.ConnectionStringSettingsCollection.Item(System.String)",
+            "label": "P:System.Configuration.ConnectionStringSettingsCollection.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1fc58474-cef0-40dd-8a2d-9ce25faaa7f8",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "P:System.Configuration.ConnectionStringSettings.ConnectionString"
+            },
+            "kind": "File",
+            "path": "Data\\SchoolContextFactory.cs",
+            "snippet": "var connectionString = ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "P:System.Configuration.ConnectionStringSettings.ConnectionString",
+            "label": "P:System.Configuration.ConnectionStringSettings.ConnectionString",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 9,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9e20c8c3-a067-4e8f-8e63-36885ab5d645",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Edit([Bind(Include = \u0022CourseID,Title,Credits,DepartmentID,TeachingMaterialImagePath\u0022)] Course course, HttpPostedFileBase teachingMaterialImage)",
+              "protected": "T:System.Web.HttpPostedFileBase"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "public ActionResult Edit([Bind(Include = \u0022CourseID,Title,Credits,DepartmentID,TeachingMaterialImagePath\u0022)] Course course, HttpPostedFileBase teachingMaterialImage)",
+            "protectedSnippet": "T:System.Web.HttpPostedFileBase",
+            "label": "T:System.Web.HttpPostedFileBase",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 127,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "bbe6e5d2-425b-4d77-abf4-128105f80364",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "teachingMaterialImage.SaveAs(filePath);",
+              "protected": "M:System.Web.HttpPostedFileBase.SaveAs(System.String)"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "teachingMaterialImage.SaveAs(filePath);",
+            "protectedSnippet": "M:System.Web.HttpPostedFileBase.SaveAs(System.String)",
+            "label": "M:System.Web.HttpPostedFileBase.SaveAs(System.String)",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 179,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "897bc6eb-facc-456e-938c-05652b57b3c2",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }",
+              "protected": "P:System.Web.HttpPostedFileBase.ContentLength"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }",
+            "protectedSnippet": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "label": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 148,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "44c8b687-269e-4af8-a95b-6dfb6687b5fb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();",
+              "protected": "P:System.Web.HttpPostedFileBase.FileName"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();",
+            "protectedSnippet": "P:System.Web.HttpPostedFileBase.FileName",
+            "label": "P:System.Web.HttpPostedFileBase.FileName",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 138,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "1c809010-1cb5-45ec-a9d1-1ff56526a29b",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (teachingMaterialImage != null \u0026\u0026 teachingMaterialImage.ContentLength \u003E 0)\r\n                {\r\n                    // Validate file type\r\n                    var allowedExtensions = new[] { \u0022.jpg\u0022, \u0022.jpeg\u0022, \u0022.png\u0022, \u0022.gif\u0022, \u0022.bmp\u0022 };\r\n                    var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();\r\n                    \r\n                    if (!allowedExtensions.Contains(fileExtension))\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Please upload a valid image file (jpg, jpeg, png, gif, bmp).\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    // Validate file size (max 5MB)\r\n                    if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    try\r\n                    {\r\n                        // Create uploads directory if it doesn\u0027t exist\r\n                        var uploadsPath = Server.MapPath(\u0022~/Uploads/TeachingMaterials/\u0022);\r\n                        if (!Directory.Exists(uploadsPath))\r\n                        {\r\n                            Directory.CreateDirectory(uploadsPath);\r\n                        }\r\n\r\n                        // Generate unique filename\r\n                        var fileName = $\u0022course_{course.CourseID}_{Guid.NewGuid()}{fileExtension}\u0022;\r\n                        var filePath = Path.Combine(uploadsPath, fileName);\r\n\r\n                        // Delete old file if exists\r\n                        if (!string.IsNullOrEmpty(course.TeachingMaterialImagePath))\r\n                        {\r\n                            var oldFilePath = Server.MapPath(course.TeachingMaterialImagePath);\r\n                            if (System.IO.File.Exists(oldFilePath))\r\n                            {\r\n                                System.IO.File.Delete(oldFilePath);\r\n                            }\r\n                        }\r\n\r\n                        // Save new file\r\n                        teachingMaterialImage.SaveAs(filePath);\r\n                        course.TeachingMaterialImagePath = $\u0022~/Uploads/TeachingMaterials/{fileName}\u0022;\r\n                    }\r\n                    catch (Exception ex)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Error uploading file: \u0022 \u002B ex.Message);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n                }",
+              "protected": "P:System.Web.HttpPostedFileBase.ContentLength"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "if (teachingMaterialImage != null \u0026\u0026 teachingMaterialImage.ContentLength \u003E 0)\r\n                {\r\n                    // Validate file type\r\n                    var allowedExtensions = new[] { \u0022.jpg\u0022, \u0022.jpeg\u0022, \u0022.png\u0022, \u0022.gif\u0022, \u0022.bmp\u0022 };\r\n                    var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();\r\n                    \r\n                    if (!allowedExtensions.Contains(fileExtension))\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Please upload a valid image file (jpg, jpeg, png, gif, bmp).\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    // Validate file size (max 5MB)\r\n                    if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    try\r\n                    {\r\n                        // Create uploads directory if it doesn\u0027t exist\r\n                        var uploadsPath = Server.MapPath(\u0022~/Uploads/TeachingMaterials/\u0022);\r\n                        if (!Directory.Exists(uploadsPath))\r\n                        {\r\n                            Directory.CreateDirectory(uploadsPath);\r\n                        }\r\n\r\n                        // Generate unique filename\r\n                        var fileName = $\u0022course_{course.CourseID}_{Guid.NewGuid()}{fileExtension}\u0022;\r\n                        var filePath = Path.Combine(uploadsPath, fileName);\r\n\r\n                        // Delete old file if exists\r\n                        if (!string.IsNullOrEmpty(course.TeachingMaterialImagePath))\r\n                        {\r\n                            var oldFilePath = Server.MapPath(course.TeachingMaterialImagePath);\r\n                            if (System.IO.File.Exists(oldFilePath))\r\n                            {\r\n                                System.IO.File.Delete(oldFilePath);\r\n                            }\r\n                        }\r\n\r\n                        // Save new file\r\n                        teachingMaterialImage.SaveAs(filePath);\r\n                        course.TeachingMaterialImagePath = $\u0022~/Uploads/TeachingMaterials/{fileName}\u0022;\r\n                    }\r\n                    catch (Exception ex)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Error uploading file: \u0022 \u002B ex.Message);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n                }",
+            "protectedSnippet": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "label": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 134,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "018cc8eb-0a0f-49fd-aefd-a26a43ce2d8b",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public ActionResult Create([Bind(Include = \u0022CourseID,Title,Credits,DepartmentID,TeachingMaterialImagePath\u0022)] Course course, HttpPostedFileBase teachingMaterialImage)",
+              "protected": "T:System.Web.HttpPostedFileBase"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "public ActionResult Create([Bind(Include = \u0022CourseID,Title,Credits,DepartmentID,TeachingMaterialImagePath\u0022)] Course course, HttpPostedFileBase teachingMaterialImage)",
+            "protectedSnippet": "T:System.Web.HttpPostedFileBase",
+            "label": "T:System.Web.HttpPostedFileBase",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 44,
+            "column": 8
+          }
+        },
+        {
+          "incidentId": "28bb63b6-dc7d-4f8d-a834-e8ce0069d433",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "teachingMaterialImage.SaveAs(filePath);",
+              "protected": "M:System.Web.HttpPostedFileBase.SaveAs(System.String)"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "teachingMaterialImage.SaveAs(filePath);",
+            "protectedSnippet": "M:System.Web.HttpPostedFileBase.SaveAs(System.String)",
+            "label": "M:System.Web.HttpPostedFileBase.SaveAs(System.String)",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 86,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "5bc2139b-8aab-4b51-8db6-0762df735dee",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }",
+              "protected": "P:System.Web.HttpPostedFileBase.ContentLength"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }",
+            "protectedSnippet": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "label": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 65,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "beb3f173-adbb-4427-99fb-c952f1fa7a3e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();",
+              "protected": "P:System.Web.HttpPostedFileBase.FileName"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();",
+            "protectedSnippet": "P:System.Web.HttpPostedFileBase.FileName",
+            "label": "P:System.Web.HttpPostedFileBase.FileName",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 55,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "43b4cbd6-7ebc-47d0-8b41-5c4809375dc5",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "if (teachingMaterialImage != null \u0026\u0026 teachingMaterialImage.ContentLength \u003E 0)\r\n                {\r\n                    // Validate file type\r\n                    var allowedExtensions = new[] { \u0022.jpg\u0022, \u0022.jpeg\u0022, \u0022.png\u0022, \u0022.gif\u0022, \u0022.bmp\u0022 };\r\n                    var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();\r\n                    \r\n                    if (!allowedExtensions.Contains(fileExtension))\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Please upload a valid image file (jpg, jpeg, png, gif, bmp).\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    // Validate file size (max 5MB)\r\n                    if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    try\r\n                    {\r\n                        // Create uploads directory if it doesn\u0027t exist\r\n                        var uploadsPath = Server.MapPath(\u0022~/Uploads/TeachingMaterials/\u0022);\r\n                        if (!Directory.Exists(uploadsPath))\r\n                        {\r\n                            Directory.CreateDirectory(uploadsPath);\r\n                        }\r\n\r\n                        // Generate unique filename\r\n                        var fileName = $\u0022course_{course.CourseID}_{Guid.NewGuid()}{fileExtension}\u0022;\r\n                        var filePath = Path.Combine(uploadsPath, fileName);\r\n\r\n                        // Save file\r\n                        teachingMaterialImage.SaveAs(filePath);\r\n                        course.TeachingMaterialImagePath = $\u0022~/Uploads/TeachingMaterials/{fileName}\u0022;\r\n                    }\r\n                    catch (Exception ex)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Error uploading file: \u0022 \u002B ex.Message);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n                }",
+              "protected": "P:System.Web.HttpPostedFileBase.ContentLength"
+            },
+            "kind": "File",
+            "path": "Controllers\\CoursesController.cs",
+            "snippet": "if (teachingMaterialImage != null \u0026\u0026 teachingMaterialImage.ContentLength \u003E 0)\r\n                {\r\n                    // Validate file type\r\n                    var allowedExtensions = new[] { \u0022.jpg\u0022, \u0022.jpeg\u0022, \u0022.png\u0022, \u0022.gif\u0022, \u0022.bmp\u0022 };\r\n                    var fileExtension = Path.GetExtension(teachingMaterialImage.FileName).ToLower();\r\n                    \r\n                    if (!allowedExtensions.Contains(fileExtension))\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Please upload a valid image file (jpg, jpeg, png, gif, bmp).\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    // Validate file size (max 5MB)\r\n                    if (teachingMaterialImage.ContentLength \u003E 5 * 1024 * 1024)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022File size must be less than 5MB.\u0022);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n\r\n                    try\r\n                    {\r\n                        // Create uploads directory if it doesn\u0027t exist\r\n                        var uploadsPath = Server.MapPath(\u0022~/Uploads/TeachingMaterials/\u0022);\r\n                        if (!Directory.Exists(uploadsPath))\r\n                        {\r\n                            Directory.CreateDirectory(uploadsPath);\r\n                        }\r\n\r\n                        // Generate unique filename\r\n                        var fileName = $\u0022course_{course.CourseID}_{Guid.NewGuid()}{fileExtension}\u0022;\r\n                        var filePath = Path.Combine(uploadsPath, fileName);\r\n\r\n                        // Save file\r\n                        teachingMaterialImage.SaveAs(filePath);\r\n                        course.TeachingMaterialImagePath = $\u0022~/Uploads/TeachingMaterials/{fileName}\u0022;\r\n                    }\r\n                    catch (Exception ex)\r\n                    {\r\n                        ModelState.AddModelError(\u0022teachingMaterialImage\u0022, \u0022Error uploading file: \u0022 \u002B ex.Message);\r\n                        ViewBag.DepartmentID = new SelectList(db.Departments, \u0022DepartmentID\u0022, \u0022Name\u0022, course.DepartmentID);\r\n                        return View(course);\r\n                    }\r\n                }",
+            "protectedSnippet": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "label": "P:System.Web.HttpPostedFileBase.ContentLength",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 51,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "e6247e46-4767-4548-8885-e878b0c91a07",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "T:System.Configuration.ConfigurationManager"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "T:System.Configuration.ConfigurationManager",
+            "label": "T:System.Configuration.ConfigurationManager",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "8830904c-de37-452e-aa8a-fb2e24a52fd1",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "T:System.Configuration.ConnectionStringSettingsCollection"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "T:System.Configuration.ConnectionStringSettingsCollection",
+            "label": "T:System.Configuration.ConnectionStringSettingsCollection",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "849fa655-5f4e-46d3-a337-6080237e5838",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "P:System.Configuration.ConfigurationManager.ConnectionStrings"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "P:System.Configuration.ConfigurationManager.ConnectionStrings",
+            "label": "P:System.Configuration.ConfigurationManager.ConnectionStrings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "34706d4e-2220-46e4-81e1-21282dd4188e",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "T:System.Configuration.ConnectionStringSettings"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "T:System.Configuration.ConnectionStringSettings",
+            "label": "T:System.Configuration.ConnectionStringSettings",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "65f186a4-6df4-4fb6-bf06-fccec1ce1cf7",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "P:System.Configuration.ConnectionStringSettingsCollection.Item(System.String)"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "P:System.Configuration.ConnectionStringSettingsCollection.Item(System.String)",
+            "label": "P:System.Configuration.ConnectionStringSettingsCollection.Item(System.String)",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d23bf3d7-9b2b-45f1-8d68-68c9cb12d038",
+          "ruleId": "Api.0002",
+          "description": "API is available in package System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3. Add package reference to System.Configuration.ConfigurationManager, 9.0.0-preview.6.24302.3",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+              "protected": "P:System.Configuration.ConnectionStringSettings.ConnectionString"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "var connectionString = System.Configuration.ConfigurationManager.ConnectionStrings[\u0022DefaultConnection\u0022].ConnectionString;",
+            "protectedSnippet": "P:System.Configuration.ConnectionStringSettings.ConnectionString",
+            "label": "P:System.Configuration.ConnectionStringSettings.ConnectionString",
+            "properties": {
+              "PackageId": "System.Configuration.ConfigurationManager",
+              "PackageNewVersion": "9.0.0-preview.6.24302.3"
+            },
+            "line": 26,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d9d43bd2-da20-41b8-a898-34880d1982a7",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "T:System.Web.Routing.RouteTable"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "T:System.Web.Routing.RouteTable",
+            "label": "T:System.Web.Routing.RouteTable",
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "ca5f4046-cdea-4652-b688-5c0698782b1b",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "T:System.Web.Routing.RouteCollection"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "T:System.Web.Routing.RouteCollection",
+            "label": "T:System.Web.Routing.RouteCollection",
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "e2c48adb-6ccc-4dab-87f1-67e2e724a149",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+              "protected": "P:System.Web.Routing.RouteTable.Routes"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "RouteConfig.RegisterRoutes(RouteTable.Routes);",
+            "protectedSnippet": "P:System.Web.Routing.RouteTable.Routes",
+            "label": "P:System.Web.Routing.RouteTable.Routes",
+            "line": 17,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "f77400bb-9201-4ac2-9d73-4f65019c03df",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpApplication",
+              "protected": "M:System.Web.HttpApplication.#ctor"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "HttpApplication",
+            "protectedSnippet": "M:System.Web.HttpApplication.#ctor",
+            "label": "M:System.Web.HttpApplication.#ctor",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 11,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "790f8068-6194-4ad5-be05-5d4dc0513008",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.SystemWebAdapters, 1.4.0. Add package reference to Microsoft.AspNetCore.SystemWebAdapters, 1.4.0",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "HttpApplication",
+              "protected": "T:System.Web.HttpApplication"
+            },
+            "kind": "File",
+            "path": "Global.asax.cs",
+            "snippet": "HttpApplication",
+            "protectedSnippet": "T:System.Web.HttpApplication",
+            "label": "T:System.Web.HttpApplication",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.SystemWebAdapters",
+              "PackageNewVersion": "1.4.0"
+            },
+            "line": 11,
+            "column": 34
+          }
+        },
+        {
+          "incidentId": "bf1e4bb2-7cf2-424a-90df-73acb3bcc6e8",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "ContosoUniversity.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "public static void RegisterRoutes(RouteCollection routes)",
+              "protected": "T:System.Web.Routing.RouteCollection"
+            },
+            "kind": "File",
+            "path": "App_Start\\RouteConfig.cs",
+            "snippet": "public static void RegisterRoutes(RouteCollection routes)",
+            "protectedSnippet": "T:System.Web.Routing.RouteCollection",
+            "label": "T:System.Web.Routing.RouteCollection",
+            "line": 7,
+            "column": 8
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "Msmq",
+          "incidents": [
+            "d4e2827b-ce7c-40c5-82bf-07cff53335a9",
+            "921aa33e-43e7-44cd-a263-7a9c307af257",
+            "83999c4f-65b7-4dd1-a031-896d802b7c7f",
+            "66d7bd21-782f-4820-a27c-5e0cd333793b",
+            "53cb1028-cac4-4ea1-b78e-16652763d6bb",
+            "47052a2f-35c3-4d6e-a2f0-9b0251c221b5",
+            "d98408e4-aa01-450b-ba70-c8fb48be52f2",
+            "5d43cc05-730e-49c8-ae37-3c72f9ae82b3",
+            "5625d6e3-fab4-4a3a-809d-33aecc619ddd",
+            "fb6077aa-bbfd-4f0b-918a-692c87a42cbc",
+            "b24be80f-8a6b-4f66-9d76-4d7576ca6cc0",
+            "183f202e-aaa8-432c-a1db-358b450f9aca",
+            "e54beabb-3213-43bc-b5c1-e274a6fb991d",
+            "2e0e893c-5e33-410b-b6fb-786c0e665f36",
+            "109d06ce-b35f-45ca-a71b-674a937737f5",
+            "9fb38f2c-5e4c-4d8a-bfa4-741817dd5d5e",
+            "60106128-c4b6-414c-ac51-d4fa909c983b",
+            "eeff3b66-1891-47b4-afdc-4c3906205556",
+            "fe2bf9be-a9bc-4983-a709-699a7c99a97e",
+            "d0da4226-956c-4cdd-b745-876e7b67cf4b",
+            "6cc1968c-509f-4a97-a43d-e1e655be2354",
+            "560e74cf-3f2b-4b34-92c2-609794771cd9",
+            "fb255b93-a65b-4f64-b065-00ec4fe5b779",
+            "a1552abc-5973-43f7-83b6-9304a5bf67b6",
+            "f2d6e027-c7ec-411f-bfaf-7e3e51eb2d3f",
+            "519a4a5d-8a04-4d14-a557-db45e5920c47",
+            "23f56a7e-ad93-422f-9a94-dadb7ff95b13",
+            "d8ebe882-4d13-4ffe-b931-4f3c8b8fad7f",
+            "c140edab-2af6-42db-9ee3-326a9ceec442",
+            "1c0f5a04-eb1e-467b-86bf-ada125994cad",
+            "bf13bde1-8432-4062-8482-fd1b3379ba75",
+            "9f436aae-435f-45e7-91e5-ae0aacd05488",
+            "84dd1077-ed31-435e-9b26-f5251d33025e",
+            "529dfc45-45f7-4e56-bb76-464eed76e2e5",
+            "21459cd7-c306-4585-8bf9-cd9e1713c8c9",
+            "5bedeaf5-be4e-4fbe-b6a0-fffdf61e2be2",
+            "76ddbc74-3257-464c-90f8-a985ada9943a",
+            "71111217-4d93-4628-9c93-b94bf490bfac",
+            "8866da82-6c79-44de-80f0-cd16ea3138b4",
+            "b18fbbc7-57f1-4401-a4a3-28479dd59e2d",
+            "a194c587-f403-4915-b77d-93b10818af13",
+            "5c42e30f-2319-4d28-b8bc-099edf8bf0b0",
+            "bbfd853b-3f2c-4bd5-8810-99e983b00868",
+            "8ae14292-b77c-4d60-a17b-c34c6f504fd2",
+            "d487541e-3377-4456-9297-c9db53f9fcc9",
+            "6a027650-c016-4503-8d9a-6d07f2752fed",
+            "670ee6b4-d695-4f43-a140-a4fa5e59ad61",
+            "07ec9ab4-a1f4-4c22-b04c-793e2ce8a0b4",
+            "6bc62b70-0a11-45a3-8bef-6177b8b57ff8",
+            "c0a8b826-2d69-4882-9c99-7b713e7b4333",
+            "727515f4-eb82-49b6-9534-cfee86755a31",
+            "6659bc88-c930-4939-b44c-9616c46b7051",
+            "19dd0f52-184d-4e40-b5e9-a824b4c3440a",
+            "0b3b339c-a7c4-4515-bea1-9d961891689a",
+            "83a6bf4c-f649-40dd-9f6b-d7de739e6fe2",
+            "6880aadb-f8e5-44c6-93cb-1b49a6723bbf",
+            "a9154668-3814-4ca6-9eb9-f49a63a5a840",
+            "d5940026-9c49-47aa-b97b-e68b95ff2fd9",
+            "f75db742-7586-4a03-935d-d4d6f2085e52"
+          ]
+        },
+        {
+          "featureId": "LegacyConfiguration",
+          "incidents": [
+            "d23bf3d7-9b2b-45f1-8d68-68c9cb12d038",
+            "65f186a4-6df4-4fb6-bf06-fccec1ce1cf7",
+            "34706d4e-2220-46e4-81e1-21282dd4188e",
+            "849fa655-5f4e-46d3-a337-6080237e5838",
+            "8830904c-de37-452e-aa8a-fb2e24a52fd1",
+            "e6247e46-4767-4548-8885-e878b0c91a07",
+            "1fc58474-cef0-40dd-8a2d-9ce25faaa7f8",
+            "be02b857-0308-4a92-8e67-c2eaa5250280",
+            "b4515dbb-0190-41c4-a9b0-9e0d3a534d6a",
+            "c620fc6b-1bc1-421a-a1c9-4bc5860d69f3",
+            "48a69f49-4280-4db1-a30a-52e384c0ed6e",
+            "034593f2-c5b2-4518-a3b9-1df7bdee42a0",
+            "5fa677f8-a5ac-4791-9b51-53da4c003602",
+            "ce10dce8-f02d-463e-a142-2774568191c2",
+            "7d53ee79-2526-4780-96b5-4e78e9914d4e",
+            "21ccaa6c-d943-4fee-aea9-eb31f6e0e5cc"
+          ]
+        },
+        {
+          "featureId": "SystemWeb",
+          "incidents": [
+            "bf1e4bb2-7cf2-424a-90df-73acb3bcc6e8",
+            "790f8068-6194-4ad5-be05-5d4dc0513008",
+            "f77400bb-9201-4ac2-9d73-4f65019c03df",
+            "e2c48adb-6ccc-4dab-87f1-67e2e724a149",
+            "ca5f4046-cdea-4652-b688-5c0698782b1b",
+            "d9d43bd2-da20-41b8-a898-34880d1982a7",
+            "43b4cbd6-7ebc-47d0-8b41-5c4809375dc5",
+            "beb3f173-adbb-4427-99fb-c952f1fa7a3e",
+            "5bc2139b-8aab-4b51-8db6-0762df735dee",
+            "28bb63b6-dc7d-4f8d-a834-e8ce0069d433",
+            "018cc8eb-0a0f-49fd-aefd-a26a43ce2d8b",
+            "1c809010-1cb5-45ec-a9d1-1ff56526a29b",
+            "44c8b687-269e-4af8-a95b-6dfb6687b5fb",
+            "897bc6eb-facc-456e-938c-05652b57b3c2",
+            "bbe6e5d2-425b-4d77-abf4-128105f80364",
+            "9e20c8c3-a067-4e8f-8e63-36885ab5d645"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "NuGet package functionality is included with framework reference.\n\nPackage needs to be removed.",
+      "label": "NuGet package functionality is included with framework reference",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0001": {
+      "id": "NuGet.0001",
+      "isFeature": false,
+      "description": "NuGet package is incompatible with selected target framework.\n\nPackage needs to be upgraded to a version supporting selected project target framework. If there no new package versions supporting new target framework, different package needs to be used and all code needs to be upgraded to new API.",
+      "label": "NuGet package is incompatible",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262529",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet package is deprecated.\n\nGo to its documentation and if there is a guidance for replacement of functionality provided by this package.",
+      "label": "NuGet package is deprecated",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0004": {
+      "id": "NuGet.0004",
+      "isFeature": false,
+      "description": "NuGet package contains security vulnerabilities.\n\nPackage needs to be upgraded to a newer version that addresses known security vulnerabilities.",
+      "label": "NuGet package contains security vulnerability",
+      "severity": "Optional",
+      "effort": 1
+    },
+    "Project.0001": {
+      "id": "Project.0001",
+      "isFeature": false,
+      "description": "Project file needs to be converted to SDK-style. Modern .NET framework projects require a change in the project file format and use SDK corresponding to project flavor and functionality.",
+      "label": "Project file needs to be converted to SDK-style",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0001": {
+      "id": "Feature.0001",
+      "isFeature": true,
+      "description": "System.Web.Optimization bundling and minification is not supported in .NET Core and should be replaced with actual html tags pointing to content files.",
+      "label": "System.Web.Optimization bundling and minification is not supported in .NET Core and should be replaced with actual html tags pointing to content files",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.1000": {
+      "id": "Feature.1000",
+      "isFeature": true,
+      "description": "Convert application initialization code from Global.asax.cs to .NET Core and clean up Global.asax.cs.",
+      "label": "Convert application initialization code from Global.asax.cs to .NET Core and clean up Global.asax.cs",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0002": {
+      "id": "Feature.0002",
+      "isFeature": true,
+      "description": "Routes registration via RouteCollection is not supported in .NET Core and needs to be converted to the route mappings on the application object.",
+      "label": "Routes registration via RouteCollection is not supported in .NET Core and needs to be converted to the route mappings on the application object",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Feature.0008": {
+      "id": "Feature.0008",
+      "isFeature": true,
+      "description": "Convert System.Messaging to MSMQ in .NET Core.",
+      "label": "Convert System.Messaging to MSMQ in .NET Core",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Msmq": {
+      "id": "Msmq",
+      "isFeature": false,
+      "description": "Microsoft Message Queue (MSMQ) APIs for Windows-based message queuing that are not supported in .NET Core/.NET. MSMQ is a Windows-specific technology. Migrate to RabbitMQ, Azure Service Bus, or other modern message queues.",
+      "label": "MSMQ \u0026 Message Queuing",
+      "severity": "Mandatory",
+      "effort": 2,
+      "links": [
+        {
+          "title": "Azure Service Bus",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341616",
+          "isCustom": false
+        }
+      ]
+    },
+    "LegacyConfiguration": {
+      "id": "LegacyConfiguration",
+      "isFeature": false,
+      "description": "Legacy XML-based configuration system (app.config/web.config) that has been replaced by a more flexible configuration model in .NET Core. The old system was rigid and XML-based. Migrate to Microsoft.Extensions.Configuration with JSON/environment variables; use System.Configuration.ConfigurationManager NuGet package as interim bridge if needed.",
+      "label": "Legacy Configuration System",
+      "severity": "Mandatory",
+      "effort": 2,
+      "links": [
+        {
+          "title": "Configuration in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341702",
+          "isCustom": false
+        }
+      ]
+    },
+    "SystemWeb": {
+      "id": "SystemWeb",
+      "isFeature": false,
+      "description": "Legacy ASP.NET Framework APIs for web applications (System.Web.*) that don\u0027t exist in ASP.NET Core due to architectural differences. ASP.NET Core represents a complete redesign of the web framework. Migrate to ASP.NET Core equivalents or consider System.Web.Adapters package for compatibility.",
+      "label": "ASP.NET Framework (System.Web)",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Migrate from ASP.NET to ASP.NET Core",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341905",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}
